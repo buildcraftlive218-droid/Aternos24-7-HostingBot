@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "PejuangKotak-ArBV.aternos.me",
+    "port": 12650,
     "version": "",
     "try-creative": false
   },
